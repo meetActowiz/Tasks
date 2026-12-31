@@ -1,0 +1,95 @@
+[
+    {
+        "url": "https://minutes.noon.com/uae-en/now-product/ZEF233CE492EB42312C0AZ-1/",
+        "sku": "ZEF233CE492EB42312C0AZ-1",
+        "currency": "",
+        "brand": "Bayara",
+        "mrp": "8.35",
+        "title": "Parsley",
+        "size": "7g",
+        "selling_price": "8.35",
+        "discount_percent": null,
+        "images": [
+            "https://f.nooncdn.com/p/pzsku/ZEF233CE492EB42312C0AZ/45/1750010417/1b7f1e7e-f62a-463b-9b4e-c41f5d4e6a34.jpg?width=720",
+            "https://f.nooncdn.com/p/pzsku/ZEF233CE492EB42312C0AZ/45/1750010417/708a5ee2-dbb6-4f38-8629-fe4d11aa5ff6.jpg?width=720",
+            "https://f.nooncdn.com/p/pzsku/ZEF233CE492EB42312C0AZ/45/1750010418/33f87ebe-667f-4fe0-8322-b9f20fba5774.jpg?width=720",
+            "https://f.nooncdn.com/p/pzsku/ZEF233CE492EB42312C0AZ/45/1750010418/58e66c93-5d02-43df-9d5a-de2c9e0b4de1.jpg?width=720"
+        ],
+        "select_option": [],
+        "nutrition_facts": {
+            "Calories": {
+                "Per serving": "29 kcal/ 121 KJ",
+                "daily_value": "1%"
+            },
+            "Total Fat": {
+                "Per serving": "0.5 g",
+                "daily_value": "1%"
+            },
+            "Of which saturated": {
+                "Per serving": "0 g",
+                "daily_value": "0%"
+            },
+            "Trans fat": {
+                "Per serving": "0 g",
+                "daily_value": "0%"
+            },
+            "Cholesterol": {
+                "Per serving": "0 mg",
+                "daily_value": "0%"
+            },
+            "Sodium": {
+                "Per serving": "20 mg",
+                "daily_value": "1%"
+            },
+            "Total Carbohydrate": {
+                "Per serving": "4 g",
+                "daily_value": "2%"
+            },
+            "Dietary Fiber": {
+                "Per serving": "3 g",
+                "daily_value": "11%"
+            }
+        },
+        "overview": [
+            "Per serving",
+            "%DV",
+            "Calories",
+            "29 kcal/ 121 KJ",
+            "1%",
+            "Total Fat",
+            "0.5 g",
+            "1%",
+            "Of which saturated",
+            "0 g",
+            "0%",
+            "Trans fat",
+            "0 g",
+            "0%",
+            "Cholesterol",
+            "0 mg",
+            "0%",
+            "Sodium",
+            "20 mg",
+            "1%",
+            "Total Carbohydrate",
+            "4 g",
+            "2%",
+            "Dietary Fiber",
+            "3 g",
+            "11%",
+            "View more",
+            "Note: Amount are per serving (serving size Serving Size 10 g)"
+        ],
+        "specifications": {
+            "Size Unit": "grams",
+            "Product Ingredients": "Parsley",
+            "Dietary Needs": "Vegetarian",
+            "Storage Requirements": "Ambient(18-25 C)",
+            "Product Packaging": "Plastic Bottle",
+            "Size": "7",
+            "Item Pack Quantity": "Single",
+            "Country of Origin": "United Arab Emirates (UAE)"
+        },
+        "serving_note": "Note: Amount are per serving (serving size Serving Size 10 g)"
+    }
+]
