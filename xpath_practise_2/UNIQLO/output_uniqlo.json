@@ -1,0 +1,28 @@
+[
+    {
+        "style_id": "486624",
+        "variant_id": "486624-09-100-000",
+        "product_name": "ダウンパーカ",
+        "description": "- 身頃と肩まわりにゆとりを持たせた、リラックスシルエット。<br>- *サイズによりステッチの幅、位置が異なる場合があります。",
+        "category": "ブルゾン・パーカ",
+        "subcategory": "パフテック・ダウン",
+        "colour": "BLACK",
+        "size": "100(3-4歳)",
+        "material": "表側: 100% ナイロン ( 100% リサイクルナイロン繊維を使用 )/ 中わた: 本体: 90% ダウン, 10% フェザー/ フード: 100% ポリエステル/ 裏側: 100% ポリエステル/ ポケット布: 100% ポリエステル",
+        "selling_price": 7990,
+        "currency": "JPY",
+        "promotion_available": true,
+        "is_discounted": false,
+        "promo_price": 7990,
+        "variant_url": "https://www.uniqlo.com/jp/ja/products/E486624-000/00",
+        "rating_average": 3.9,
+        "review_count": 11,
+        "image_urls": [
+            "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_10_486624_3x4.jpg",
+            "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_38_486624_3x4.jpg",
+            "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_01_486624_3x4.jpg",
+            "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_09_486624_3x4.jpg"
+        ],
+        "crawl_time": "27-01-01T17:39:40"
+    }
+]
